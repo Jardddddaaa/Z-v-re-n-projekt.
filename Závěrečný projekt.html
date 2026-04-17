@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Tvoje Jméno + ChatGPT GPT-5.3">
+<title>Norsko - Země fjordů</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+
+        /* DUHOVÉ POZADÍ */
+        background: linear-gradient(270deg, red, orange, yellow, green, blue, indigo, violet);
+        background-size: 1400% 1400%;
+        animation: rainbow 10s ease infinite;
+    }
+
+    @keyframes rainbow {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    header {
+        text-align: center;
+        padding: 40px;
+        background: rgba(0,0,0,0.6);
+    }
+
+    nav {
+        text-align: center;
+        margin: 20px;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        font-weight: bold;
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid white;
+    }
+
+    section {
+        padding: 30px;
+        margin: 20px;
+        background: rgba(0,0,0,0.7);
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        color: #00eaff;
+    }
+
+    img {
+        max-width: 100%;
+        border-radius: 10px;
+        margin-top: 15px;
+    }
+
+    /* AKORDEON */
+    .accordion {
+        margin-top: 15px;
+        padding: 12px;
+        background: #222;
+        border: none;
+        color: white;
+        cursor: pointer;
+        width: 100%;
+        text-align: left;
+    }
+
+    .panel {
+        display: none;
+        padding: 10px;
+        background: #111;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(0,0,0,0.6);
+    }
+</style>
+</head>
+
+<body>
+
+<header id="top">
+    <h1>Norsko</h1>
+    <h2>Krásná země, kde jsem nikdy nebyl XD</h2>
+</header>
+
+<nav>
+    <a href="#oslo">Oslo</a>
+    <a href="#fjordy">Fjordy</a>
+    <a href="#lofoty">Lofoty</a>
+</nav>
+
+<section id="oslo">
+    <h2>Oslo</h2>
+    <p>
+        Hlavní město Norska je moderní, čisté a obklopené přírodou. 
+        Najdete zde kombinaci skandinávského designu, muzeí a zelených parků.
+    </p>
+
+    <p>
+        Mezi hlavní atrakce patří Opera v Oslu, Vigelandův park a muzea Vikingů.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1508182311256-e3f7d8d1e4c3" alt="Oslo">
+
+    <button class="accordion">Zajímavosti o Oslu</button>
+    <div class="panel">
+        <p>• Oslo je jedno z nejdražších měst na světě</p>
+        <p>• Má silný důraz na ekologii</p>
+        <p>• V zimě zde můžeš vidět sníh i ve městě</p>
+    </div>
+
+    <a href="#top">⬆ Zpět nahoru</a>
+</section>
+
+<section id="fjordy">
+    <h2>Fjordy</h2>
+    <p>
+        Norské fjordy jsou jedním z nejkrásnějších přírodních úkazů na světě.
+        Jsou to hluboké zálivy obklopené vysokými horami.
+    </p>
+
+    <p>
+        Nejznámější jsou Geirangerfjord a Nærøyfjord (UNESCO).
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Fjordy">
+
+    <button class="accordion">Zajímavosti o fjordech</button>
+    <div class="panel">
+        <p>• Vznikly působením ledovců</p>
+        <p>• Některé jsou hluboké přes 1000 metrů</p>
+        <p>• Oblíbené pro plavby lodí</p>
+    </div>
+
+    <a href="#top">⬆ Zpět nahoru</a>
+</section>
+
+<section id="lofoty">
+    <h2>Lofoty</h2>
+    <p>
+        Lofoty jsou souostroví na severu Norska známé dramatickou krajinou,
+        rybářskými vesnicemi a polární září.
+    </p>
+
+    <p>
+        Jsou ideální pro fotografy a milovníky přírody.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Lofoty">
+
+    <button class="accordion">Zajímavosti o Lofotech</button>
+    <div class="panel">
+        <p>• V zimě zde uvidíš polární záři</p>
+        <p>• V létě půlnoční slunce</p>
+        <p>• Tradiční rybolov sušené tresky</p>
+    </div>
+  
+    <a href="#top">⬆ Zpět nahoru</a>
+   
+        
+</section>
+
+<footer>
+    <p>&copy; 2026 Norsko web</p>
+</footer>
+
+<script>
+const acc = document.querySelectorAll(".accordion");
+acc.forEach(btn => {
+    btn.addEventListener("click", () => {
+        const panel = btn.nextElementSibling;
+        panel.style.display = panel.style.display === "block" ? "none" : "block";
+    });
+});
+</script>
+
+</body>
+</html>
